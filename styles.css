@@ -1,0 +1,312 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #192734;
+}
+img.logo{
+    height:100px;
+    width:105px;
+    border-radius: 60%;
+}
+.logo:hover{
+    transform:skew(20deg,20deg);
+}
+.left{
+    background-color:#192734;
+    margin-top: 0;
+    padding-bottom: 60px;
+    border-color: gray red;
+    border-style: solid;
+    border-width: 10px;
+    height: 50px;
+}
+.mid{
+    border-color: rgb(35, 49, 49);
+    border-style: solid ;
+    border-width: 10px;
+    background-color: rgb(35, 49, 49);
+}
+.navbar{
+    list-style: none;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 8vh;
+    background-color: rgb(179, 13, 13);
+    font-family:"Lucida Console", "Courier New", monospace;
+    font-weight: bold;
+    font-size: 20px;
+}
+.Join{
+    color: black;
+    font:bold;
+    text-align: center;
+    border:solid;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 15px;
+    position: absolute;
+    right: 45%;
+    box-shadow: 1px 2px 10px white;
+    font-family:"Lucida Console", "Courier New", monospace;
+}
+.Join:hover{
+    color: white;
+    border-color: white;
+}
+a{
+    text-decoration: none;
+    color:lightgray;
+}
+.w{
+    text-align: center;
+}
+h1{
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 50px;
+    text-shadow: 1px 2px 4px red;
+}
+h2{
+    color: grey;
+    font-family: Google Sans,Helvetica Neue,sans-serif;
+    font-size: 40px;
+}
+i{
+    color: gold;
+}
+.showoff{
+    color: whitesmoke;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    font-family: Google Sans,Helvetica Neue,sans-serif;
+    font-weight: bold;
+}
+.A{
+    position: relative;
+    width: 99%;
+    margin: 0 auto;
+}
+.A img{
+    width: 100%;
+}
+
+.B,.C{
+    color: gold;
+    
+}
+.B{
+    font-size: 40px;
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    text-shadow: 2px 2px grey;
+}
+.B{
+    background-color: rgb(22, 20, 20);
+    width: 20%;
+}
+.C{
+    font-size: 35px;
+    position: absolute;
+    top: 70%;
+    width: 100%;
+    text-align: center;
+    text-shadow: 2px 2px grey;
+}
+.C{
+    background-color: rgb(22, 20, 20);
+    width: 40%;
+}
+.mid ul ul{
+    margin-left: -50px;
+    margin-top: 20px;
+    display: none;
+    width: 150px;
+}
+.mid ul ul ul
+{
+    margin-left: -50px;
+    margin-top: 20px;
+    position:relative;
+
+}
+
+
+.footer{
+    background-color: rgb(21, 11, 56);
+    padding: 20px;
+    color: white;
+}
+div > li a, .dropbtn {
+    display: inline-block;
+    
+   font-size:20px;
+    text-align: center;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.active{
+  color: white;
+}
+div li a:hover , .dropdown:hover .dropbtn{
+    
+    color:gray;
+}
+.dropdown:hover .dropdown-content:hover .d1:hover{
+    border:solid;
+    border-width: 1px;
+    border-color:white;
+    color:black;
+}
+.dropdown-content {
+    display: none;
+    font-size: small;
+    position: absolute;
+    background-color:gray;
+    min-width: 160px;
+    clear: both;
+    z-index: 10;
+}
+div a {
+    color: rgb(255, 255, 255);
+    padding: 5px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+.dropdown-content a:hover {
+    color:white;
+}
+.dropdown:hover .dropdown-content {
+     display: block;
+}
+.d1{
+      padding: 20px;
+}
+.Y{
+    position: relative;
+    width: 99%;
+    margin: 0 auto;
+}
+.down{
+      width: 100%;
+      height: 300px;
+}
+.W{
+    font-size: 35px;
+    color: whitesmoke;
+    position: absolute;
+    width: 100%;
+    top: 60%;
+    text-align: center;
+    text-shadow: 2px 2px grey;
+}
+.X{
+    font-size: 20px;
+    color: whitesmoke;
+    position: absolute;
+    width: 100%;
+    top: 70%;
+    text-align: center;
+    text-shadow: 2px 2px grey;   
+}
+.but{
+    color: whitesmoke;
+    text-decoration: none;
+    text-align: center;
+    border:solid;
+    border-color:whitesmoke;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 15px;
+    position: absolute;
+    text-shadow: 2px 2px grey;
+    width: 10%;
+    left: 45%;
+    bottom: 5%;
+}
+img.flogo{
+    height:100px;
+    width:105px;
+    border-radius: 60%;
+}
+.flogo:hover{
+    transform:skew(20deg,20deg);
+}
+.fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 50px;
+    text-align: center;
+    text-decoration: none;
+    margin: 5px 2px;
+  }
+  
+  .fa:hover {
+      opacity: 0.7;
+  }
+  
+  .fa-facebook {
+    background: #3B5998;
+    color: white;
+  }
+  
+  .fa-twitter {
+    background: #55ACEE;
+    color: white;
+  }
+  
+  .fa-google {
+    background: #dd4b39;
+    color: white;
+  }
+  
+  .fa-linkedin {
+    background: #007bb5;
+    color: white;
+  }
+  
+  .fa-youtube {
+    background: #bb0000;
+    color: white;
+  }
+  
+  .fa-instagram {
+    background: #125688;
+    color: white;
+  }
+  .tst{
+      position: absolute;
+      width: 100%;
+      margin: auto;
+      left: 62%;
+      bottom: 5.5%;
+  }
+  .signup{
+    color:cadetblue;
+    font-weight: bold;
+    font-family: 'Poppins',sans-serif;
+    text-decoration: none;
+    text-align: center;
+    border:solid;
+    border-color: red;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 15px;
+    position: absolute;
+    width: 7%;
+    right:2%;
+    top: 6.5%;
+}
+.signup:hover{
+    color: white;
+    border-color: white;
+}
